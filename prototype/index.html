@@ -221,8 +221,8 @@ footer .credits { margin-top: 10px; font-size: 11px; color: rgba(255,255,255,.55
 <script src="data.js"></script>
 <script>
 "use strict";
-/* 引用の画像は手元（127.0.0.1・localhost）で開いたときだけ使う。公開先（GitHub Pages）では引用を外し、枠だけ残す */
-const QUOTES_ON = ["127.0.0.1", "localhost"].includes(location.hostname);
+/* 引用の画像は手元か家の中の LAN（127.x・localhost・192.168.x・10.x）で開いたときだけ使う。公開先（GitHub Pages）では引用を外し、枠だけ残す */
+const QUOTES_ON = /^(127\.|localhost$|192\.168\.|10\.)/.test(location.hostname);
 if (!QUOTES_ON) SCENES.forEach((s) => delete s.quote);
 /* data.js で CHAPTERS・PLACES・SCENES・PHOTOS・HERO_PHOTO を定義している */
 const T = {
