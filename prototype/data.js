@@ -427,6 +427,50 @@ const PLACES = [
     "en": "Kitaakita City notice (2016), on the station's resemblance discussed on social media"
    }
   ]
+ },
+ {
+  "id": "yotsuya",
+  "name": {
+   "ja": "四ツ谷駅（JR 中央・総武線）",
+   "en": "Yotsuya Station (JR Chuo-Sobu Line)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都新宿区四谷一丁目",
+   "en": "Yotsuya 1-chome, Shinjuku, Tokyo"
+  },
+  "stand": {
+   "ja": "駅の上の橋や外堀の土手から、ホームを見下ろす所（仮）",
+   "en": "From a bridge or the moat embankment above, looking down on the platforms (sample)"
+  },
+  "lat": 35.6858,
+  "lng": 139.7302,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "とても混む駅です。ホームで立ち止まって撮らないでください",
+    "橋の上では歩く人の邪魔にならないようにしてください",
+    "線路や柵の内側に入らないでください"
+   ],
+   "en": [
+    "A very busy station. Do not stop on the platform to take photos",
+    "Keep out of the way of pedestrians on the bridge",
+    "Never go past the fences toward the tracks"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "（仮）旅行サイトの聖地紹介（JR四ツ谷駅を東京の舞台の一つに挙げる）",
+    "en": "(sample) travel guides listing JR Yotsuya Station as a Tokyo location"
+   },
+   {
+    "ja": "（仮）ファンの調べ（総武線のホームと丸ノ内線の高架の並びが一致）",
+    "en": "(sample) fan research matching the Sobu Line platforms and Marunouchi Line viaduct"
+   }
+  ]
  }
 ];
 const SCENES = [
@@ -630,33 +674,8 @@ const SCENES = [
   "quote": "quotes/s08.jpg"
  },
  {
-  "id": "s09",
-  "no": 9,
-  "chapter": "reunion",
-  "place": "suga",
-  "title": {
-   "ja": "階段で、すれ違う二人",
-   "en": "Passing on the stairs"
-  },
-  "photo": null,
-  "keywords": "階段 神社 ラスト 須賀 四谷",
-  "desc": {
-   "ja": "物語の最後、大人になった二人が階段ですれ違い、振り返る場面。赤い手すりのある神社の階段です。公式のテレビCMには、制服姿の三葉がこの階段を上る姿も映ります。",
-   "en": "Near the end, the two, now adults, pass each other on a flight of stairs and turn around. The shrine stairs with red railings. An official TV spot also shows Mitsuha in her school uniform climbing these stairs."
-  },
-  "video": {
-   "id": "mPB0GbEUSNg",
-   "start": 18,
-   "channel": {
-    "ja": "東宝MOVIEチャンネル",
-    "en": "Toho Movie Channel"
-   }
-  },
-  "quote": "quotes/s09.jpg"
- },
- {
   "id": "s10",
-  "no": 10,
+  "no": 9,
   "chapter": "reunion",
   "place": "maedaminami",
   "title": {
@@ -678,5 +697,55 @@ const SCENES = [
    }
   },
   "quote": "quotes/s10.jpg"
+ },
+ {
+  "id": "s11",
+  "no": 10,
+  "chapter": "reunion",
+  "place": "yotsuya",
+  "title": {
+   "ja": "満員電車で、組紐を渡す",
+   "en": "Handing over the cord on a packed train"
+  },
+  "photo": null,
+  "keywords": "駅 電車 四ツ谷 四谷 組紐 総武線 三葉 瀧",
+  "desc": {
+   "ja": "東京に出てきた三葉が、四ツ谷駅で混んだ電車に乗り込み、瀧を見つける場面。まだ三葉を知らない瀧に、三葉は髪を結んでいた組紐を手渡します。上から見下ろすホームと、その上を横切る丸ノ内線の高架が目印です。",
+   "en": "Having come to Tokyo, Mitsuha boards a packed train at Yotsuya Station and finds Taki. Though he does not yet know her, she hands him the braided cord from her hair. The platforms seen from above, with the Marunouchi Line viaduct crossing over them, are the landmark."
+  },
+  "video": {
+   "id": "mPB0GbEUSNg",
+   "start": 19,
+   "channel": {
+    "ja": "東宝MOVIEチャンネル",
+    "en": "Toho Movie Channel"
+   }
+  },
+  "quote": "quotes/s11.jpg"
+ },
+ {
+  "id": "s09",
+  "no": 11,
+  "chapter": "reunion",
+  "place": "suga",
+  "title": {
+   "ja": "階段で、すれ違う二人",
+   "en": "Passing on the stairs"
+  },
+  "photo": null,
+  "keywords": "階段 神社 ラスト 須賀 四谷",
+  "desc": {
+   "ja": "物語の最後、大人になった二人が階段ですれ違い、振り返る場面。赤い手すりのある神社の階段です。公式のテレビCMには、制服姿の三葉がこの階段を上る姿も映ります。",
+   "en": "Near the end, the two, now adults, pass each other on a flight of stairs and turn around. The shrine stairs with red railings. An official TV spot also shows Mitsuha in her school uniform climbing these stairs."
+  },
+  "video": {
+   "id": "mPB0GbEUSNg",
+   "start": 18,
+   "channel": {
+    "ja": "東宝MOVIEチャンネル",
+    "en": "Toho Movie Channel"
+   }
+  },
+  "quote": "quotes/s09.jpg"
  }
 ];
