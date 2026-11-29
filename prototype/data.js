@@ -387,6 +387,46 @@ const PLACES = [
     "en": "(sample) ファンのブログB"
    }
   ]
+ },
+ {
+  "id": "maedaminami",
+  "name": {
+   "ja": "前田南駅（秋田内陸線）",
+   "en": "Maeda-Minami Station (Akita Nairiku Line)"
+  },
+  "area": {
+   "ja": "秋田",
+   "en": "Akita"
+  },
+  "address": {
+   "ja": "秋田県北秋田市",
+   "en": "Kitaakita, Akita"
+  },
+  "stand": {
+   "ja": "ホームの外から、待合室と階段が見える所（仮）",
+   "en": "Outside the platform, where the shelter and steps are visible (sample)"
+  },
+  "lat": 40.05063,
+  "lng": 140.40254,
+  "cert": "press",
+  "cautions": {
+   "ja": [
+    "無人の駅です。線路に入らないでください",
+    "列車の本数が少ないので、行く前に時刻表を確かめてください",
+    "駅を使う人の邪魔にならないよう、ホームに長くとどまらないでください"
+   ],
+   "en": [
+    "This is an unstaffed station. Never step onto the tracks",
+    "Trains are infrequent. Check the timetable before you go",
+    "Do not linger on the platform in the way of passengers"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "北秋田市「アニメ映画『君の名は。』の劇中に前田南駅？」（2016年。SNS で似ていると話題になったことの紹介）",
+    "en": "Kitaakita City notice (2016), on the station's resemblance discussed on social media"
+   }
+  ]
  }
 ];
 const SCENES = [
@@ -613,5 +653,30 @@ const SCENES = [
    }
   },
   "quote": "quotes/s09.jpg"
+ },
+ {
+  "id": "s10",
+  "no": 10,
+  "chapter": "reunion",
+  "place": "maedaminami",
+  "title": {
+   "ja": "山あいの無人駅から、東京へ",
+   "en": "From a mountain halt to Tokyo"
+  },
+  "photo": null,
+  "keywords": "駅 電車 秋田 前田南 三葉 東京",
+  "desc": {
+   "ja": "制服姿の三葉が、山あいの小さな無人駅から列車に乗り、東京へ向かう場面。待合室・ホーム・階段・電柱の並び、背景の山が、秋田内陸線の前田南駅とよく似ていると話題になりました。",
+   "en": "Mitsuha, in her school uniform, boards a train at a small unstaffed halt in the mountains, heading for Tokyo. The shelter, platform, steps, utility poles and mountain backdrop were widely noted as closely resembling Maeda-Minami Station on the Akita Nairiku Line."
+  },
+  "video": {
+   "id": "mPB0GbEUSNg",
+   "start": 15,
+   "channel": {
+    "ja": "東宝MOVIEチャンネル",
+    "en": "Toho Movie Channel"
+   }
+  },
+  "quote": "quotes/s10.jpg"
  }
 ];
