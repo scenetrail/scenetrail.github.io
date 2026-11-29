@@ -244,7 +244,7 @@ const T = {
     embedNote: "押すと YouTube（{c}）から読み込みます", openYt: "YouTube で開く",
     noToday: "今の写真はまだありません", photoBy: "写真",
     about: "この場面について", place: "この場面の場所",
-    address: "住所", stand: "立ち位置", route: "経路を開く", sv: "ストリートビューで見る",
+    address: "住所", stand: "立ち位置", route: "経路を開く", gmap: "Googleマップで開く", sv: "ストリートビューで見る",
     cautions: "⚠ 注意事項", sources: "出典と確かさ", checked: "に確認",
     sameplace: "同じ場所の場面", prev: "前の場面", next: "次の場面",
     report: "この場面・画像について連絡する", allScenes: "場面の一覧へ",
@@ -271,7 +271,7 @@ const T = {
     embedNote: "Tapping loads YouTube ({c})", openYt: "Open on YouTube",
     noToday: "No photo yet", photoBy: "Photo",
     about: "About this scene", place: "Where it is",
-    address: "Address", stand: "Where to stand", route: "Directions", sv: "Street View",
+    address: "Address", stand: "Where to stand", route: "Directions", gmap: "Open in Google Maps", sv: "Street View",
     cautions: "⚠ Cautions", sources: "Sources and certainty", checked: "checked",
     sameplace: "Other scenes here", prev: "Previous scene", next: "Next scene",
     report: "Report an issue with this scene or image", allScenes: "All scenes",
@@ -456,12 +456,15 @@ function scenePage(s) {
           <dl class="kv"><dt>${t("address")}</dt><dd>${esc(L_(p.address))}</dd><dt>${t("stand")}</dt><dd>${esc(L_(p.stand))}</dd></dl>
           <section class="cautions"><h2>${t("cautions")}</h2><ul>${L_(p.cautions).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>
           <a class="btn primary" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}">${t("route")} ↗</a>
+          <a class="btn" target="_blank" rel="noopener noreferrer" href="${gmapUrl(p)}">${t("gmap")} ↗</a>
           <a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${p.lat},${p.lng}">${t("sv")} ↗</a>
         </div>
       </aside>
     </div>
   </div>`;
 }
+/* Googleマップでその場所を開く（座標で。公式のリンクの形 maps/search/?api=1） */
+const gmapUrl = (p) => `https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}`;
 function baseLayer() {
   const layer = L.maplibreGL({ style: "https://tiles.openfreemap.org/styles/liberty", attribution: '<a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>' });
   layer.on("add", () => {
@@ -539,7 +542,7 @@ function afterMap() {
       if (g.members.length > 1 && lmap.getZoom() < 17) {
         m.on("click", () => lmap.fitBounds(g.members.map((x) => [x.p.lat, x.p.lng]), { padding: [90, 90], maxZoom: 18 }));
       } else {
-        m.bindPopup(popupHtml(ss) + `<div class="small">${g.members.map((x) => esc(L_(x.p.name))).join("・")}</div>`, { maxWidth: 270, minWidth: 240 });
+        m.bindPopup(popupHtml(ss) + `<div class="small">${g.members.map((x) => `${esc(L_(x.p.name))}　<a target="_blank" rel="noopener noreferrer" href="${gmapUrl(x.p)}">${t("gmap")} ↗</a>`).join("<br>")}</div>`, { maxWidth: 270, minWidth: 240 });
       }
     }
   }
