@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <title>SceneTrail 試作品</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,6 +221,9 @@ footer .credits { margin-top: 10px; font-size: 11px; color: rgba(255,255,255,.55
 <script src="data.js"></script>
 <script>
 "use strict";
+/* 引用の画像は手元（127.0.0.1・localhost）で開いたときだけ使う。公開先（GitHub Pages）では引用を外し、枠だけ残す */
+const QUOTES_ON = ["127.0.0.1", "localhost"].includes(location.hostname);
+if (!QUOTES_ON) SCENES.forEach((s) => delete s.quote);
 /* data.js で CHAPTERS・PLACES・SCENES・PHOTOS・HERO_PHOTO を定義している */
 const T = {
   ja: {
@@ -420,7 +424,7 @@ function scenePage(s) {
   const sceneFrame = `<figure class="frame"><div class="lbl">${t("theScene")}</div><div class="story" id="storyBox">
       <p>${esc(L_(s.desc))}</p>
       <div class="qbox">${s.quote ? `<img src="${s.quote}" alt="" onerror="this.remove()">` : ""}<span class="tag">${t("quote")}</span>${t("quotePh")}</div>
-      <div class="qcap">${t("copyright")}</div>
+      ${s.quote ? `<div class="qcap">${t("copyright")}</div>` : ""}
       ${v ? `<div class="vid" id="vid"><button type="button" id="playBtn">${vt ? t("playFrom").replace("{t}", vt) : t("play")}</button>
         <small>${t("embedNote").replace("{c}", esc(L_(v.channel)))}・<a href="${ytUrl}" target="_blank" rel="noopener noreferrer">${t("openYt")} ↗</a></small></div>` : ""}
     </div></figure>`;
@@ -506,7 +510,7 @@ function afterScene(s) {
 
 /* ===== 地図ページ ===== */
 function mapPage() {
-  return `<div class="wrap"><h1 class="sec-h" style="font-size:28px;margin-top:24px">${t("mapTitle")}</h1><p class="small">${t("mapLead")}</p><div id="bigmap"></div><p class="map-cap">${t("quote")}：${t("copyright")}</p></div>`;
+  return `<div class="wrap"><h1 class="sec-h" style="font-size:28px;margin-top:24px">${t("mapTitle")}</h1><p class="small">${t("mapLead")}</p><div id="bigmap"></div>${QUOTES_ON ? `<p class="map-cap">${t("quote")}：${t("copyright")}</p>` : ""}</div>`;
 }
 /* 絵のピンが重なる所は1枚にまとめて「+N」を出す（押すと寄って分かれる）。寄せ・引きのたびに並べ直す */
 function popupHtml(ss) {
