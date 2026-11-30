@@ -463,12 +463,12 @@ const PLACES = [
   },
   "sources": [
    {
-    "ja": "（仮）旅行サイトの聖地紹介（JR四ツ谷駅を東京の舞台の一つに挙げる）",
-    "en": "(sample) travel guides listing JR Yotsuya Station as a Tokyo location"
+    "ja": "近畿日本ツーリスト「君の名は。」特集（JR四ツ谷駅を東京の舞台の一つに挙げる） https://www.knt.co.jp/meito/sp/kiminonaha/",
+    "en": "KNT (Kinki Nippon Tourist) Your Name. feature, listing JR Yotsuya Station as a Tokyo location https://www.knt.co.jp/meito/sp/kiminonaha/"
    },
    {
-    "ja": "（仮）ファンの調べ（総武線のホームと丸ノ内線の高架の並びが一致）",
-    "en": "(sample) fan research matching the Sobu Line platforms and Marunouchi Line viaduct"
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その13「四ツ谷駅」（2018-05-16。本文は場面と今の写真の見比べだけ。同じ連載のその12「四谷の土手」も参考） https://welcometokyo.hatenablog.com/entry/2018/05/16/170000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.13 Yotsuya Station (2018-05-16; photo comparisons only; see also No.12 Yotsuya embankment) https://welcometokyo.hatenablog.com/entry/2018/05/16/170000"
    }
   ]
  }
