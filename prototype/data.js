@@ -471,6 +471,394 @@ const PLACES = [
     "en": "Blog Welcome Tokyo!, Tokyo locations summary No.13 Yotsuya Station (2018-05-16; photo comparisons only; see also No.12 Yotsuya embankment) https://welcometokyo.hatenablog.com/entry/2018/05/16/170000"
    }
   ]
+ },
+ {
+  "id": "roppongi",
+  "name": {
+   "ja": "六本木ヒルズ 東京シティビュー（展望台）",
+   "en": "Tokyo City View, Roppongi Hills (observation deck)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都港区六本木6-10-1 森タワー52階",
+   "en": "52F Mori Tower, 6-10-1 Roppongi, Minato, Tokyo"
+  },
+  "stand": {
+   "ja": "52階の屋内展望台の窓ぎわ、東京タワーの見える側（仮）",
+   "en": "By the windows of the indoor deck on the 52nd floor, facing Tokyo Tower (sample)"
+  },
+  "lat": 35.66046,
+  "lng": 139.72928,
+  "cert": "press",
+  "cautions": {
+   "ja": [
+    "有料の展望台です（料金・営業時間は公式サイトで確かめてください）",
+    "イベントで入れる時間が変わることがあります",
+    "窓ぎわを長く占めないでください"
+   ],
+   "en": [
+    "A paid observation deck (check prices and hours on the official site)",
+    "Hours may change for events",
+    "Do not occupy the window for long"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "アニメイトタイムズ（デートの場所として、劇中と同じ所にスクリーンを置いた催しを報じる） https://www.animatetimes.com/news/details.php?id=1479864233",
+    "en": "Animate Times, reporting an event held at the date spot shown in the film https://www.animatetimes.com/news/details.php?id=1479864233"
+   },
+   {
+    "ja": "GetNavi（新海監督がデートの場所を六本木ヒルズにした理由を話す） https://getnavi.jp/entertainment/104066/",
+    "en": "GetNavi interview with director Shinkai on choosing Roppongi Hills for the date https://getnavi.jp/entertainment/104066/"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その11「六本木ヒルズ」（2018） https://welcometokyo.hatenablog.com/entry/2018/05/14/170000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.11 Roppongi Hills (2018) https://welcometokyo.hatenablog.com/entry/2018/05/14/170000"
+   }
+  ]
+ },
+ {
+  "id": "tokyost",
+  "name": {
+   "ja": "東京駅（新幹線のりば）",
+   "en": "Tokyo Station (Shinkansen platforms)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都千代田区丸の内一丁目",
+   "en": "Marunouchi 1-chome, Chiyoda, Tokyo"
+  },
+  "stand": {
+   "ja": "改札の外からは、KITTE 丸の内の屋上庭園（6階）から駅とホームを見下ろせます（仮）",
+   "en": "Outside the gates, the KITTE Marunouchi rooftop garden (6F) overlooks the station and platforms (sample)"
+  },
+  "lat": 35.67986,
+  "lng": 139.76478,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "劇中の柱やホームは改札の中です。入るには切符が要ります",
+    "とても混む駅です。通路で立ち止まって撮らないでください",
+    "KITTE の屋上は天気や時間で閉まることがあります"
+   ],
+   "en": [
+    "The pillars and platforms in the film are inside the ticket gates; you need a ticket",
+    "A very busy station. Do not stop in passageways to take photos",
+    "The KITTE rooftop may close depending on weather and time"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "ブログ 想景の地（東京駅） https://fujisyuu01.hatenablog.jp/entry/14999689",
+    "en": "Blog Sokei no Chi (Tokyo Station) https://fujisyuu01.hatenablog.jp/entry/14999689"
+   },
+   {
+    "ja": "聖地巡礼.com「君の名は。」 https://anime-pilgrimage.com/your-name/",
+    "en": "anime-pilgrimage.com Your Name. https://anime-pilgrimage.com/your-name/"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その2「東京駅」（2018） https://welcometokyo.hatenablog.com/entry/2018/04/26/230000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.2 Tokyo Station (2018) https://welcometokyo.hatenablog.com/entry/2018/04/26/230000"
+   }
+  ]
+ },
+ {
+  "id": "omotesando",
+  "name": {
+   "ja": "表参道（けやき並木の通り）",
+   "en": "Omotesando (the zelkova avenue)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都渋谷区神宮前・港区北青山",
+   "en": "Jingumae, Shibuya / Kita-Aoyama, Minato, Tokyo"
+  },
+  "stand": {
+   "ja": "表参道駅の出口近くの、並木の歩道（仮。正確な交差点は確かめていません）",
+   "en": "The tree-lined sidewalk near Omotesando Station exits (sample; exact crossing not confirmed)"
+  },
+  "lat": 35.66523,
+  "lng": 139.71239,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "休日はとても混みます。歩道で立ち止まらないでください",
+    "お店の中や店員さんを撮らないでください"
+   ],
+   "en": [
+    "Very crowded on weekends. Do not stop on the sidewalk",
+    "Do not photograph shop interiors or staff"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "聖地巡礼.com「君の名は。」 https://anime-pilgrimage.com/your-name/",
+    "en": "anime-pilgrimage.com Your Name. https://anime-pilgrimage.com/your-name/"
+   },
+   {
+    "ja": "ブログ 想景の地（表参道） https://fujisyuu01.hatenablog.jp/entry/2019/08/17/190517",
+    "en": "Blog Sokei no Chi (Omotesando) https://fujisyuu01.hatenablog.jp/entry/2019/08/17/190517"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その3「原宿・北参道・表参道」（2018） https://welcometokyo.hatenablog.com/entry/2018/05/01/160000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.3 Harajuku, Kita-sando, Omotesando (2018) https://welcometokyo.hatenablog.com/entry/2018/05/01/160000"
+   }
+  ]
+ },
+ {
+  "id": "yoyogi",
+  "name": {
+   "ja": "代々木駅（JR 総武線のホーム）",
+   "en": "Yoyogi Station (JR Sobu Line platform)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都渋谷区代々木一丁目",
+   "en": "Yoyogi 1-chome, Shibuya, Tokyo"
+  },
+  "stand": {
+   "ja": "総武線（各駅停車）千葉方面のホームのベンチの近く（改札の中。仮）",
+   "en": "Near the benches on the Sobu Line platform for Chiba (inside the gates; sample)"
+  },
+  "lat": 35.683,
+  "lng": 139.70207,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "ホームは改札の中です。入るには切符か入場券が要ります",
+    "ホームが狭く朝夕は混みます。ベンチを長く使わないでください",
+    "黄色い線の内側で撮ってください"
+   ],
+   "en": [
+    "The platform is inside the gates; you need a ticket or platform ticket",
+    "The platform is narrow and busy at rush hour. Do not occupy the benches",
+    "Stay behind the yellow line"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "ブログ 舞台巡礼の実録（2016-10-23） https://cycle-junrei.hatenablog.jp/entry/2016/10/23/214716",
+    "en": "Blog Butai Junrei no Jitsuroku (2016-10-23) https://cycle-junrei.hatenablog.jp/entry/2016/10/23/214716"
+   },
+   {
+    "ja": "NEWT（令和トラベル）の「君の名は。」聖地の記事 https://newt.net/jpn/mag-750374543634",
+    "en": "NEWT (Reiwa Travel) article on Your Name. locations https://newt.net/jpn/mag-750374543634"
+   },
+   {
+    "ja": "ブログ アストラルのつれづれ旅日記（2016-10-26） https://astral-tanbou.com/entry/2016/10/26/210639",
+    "en": "Blog Astral travel diary (2016-10-26) https://astral-tanbou.com/entry/2016/10/26/210639"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その4「JR 代々木駅」（2018） https://welcometokyo.hatenablog.com/entry/2018/05/07/170000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.4 JR Yoyogi Station (2018) https://welcometokyo.hatenablog.com/entry/2018/05/07/170000"
+   }
+  ]
+ },
+ {
+  "id": "shibuya",
+  "name": {
+   "ja": "スターバックス SHIBUYA TSUTAYA（QFRONT 2階）",
+   "en": "Starbucks SHIBUYA TSUTAYA (QFRONT 2F)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都渋谷区宇田川町21-6 QFRONT 2階",
+   "en": "QFRONT 2F, 21-6 Udagawacho, Shibuya, Tokyo"
+  },
+  "stand": {
+   "ja": "2階の窓ぎわの席から、スクランブル交差点を見下ろす所（仮）",
+   "en": "Window seats on the 2nd floor overlooking the scramble crossing (sample)"
+  },
+  "lat": 35.65983,
+  "lng": 139.70038,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "営業中のお店です。席を使うときは注文してください",
+    "ほかのお客さんや店員さんを撮らないでください",
+    "2024年の改装で、店の中は劇中と変わっています"
+   ],
+   "en": [
+    "A working café. Order something if you use a seat",
+    "Do not photograph other customers or staff",
+    "The interior was renovated in 2024 and differs from the film"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "NEWT（令和トラベル）の「君の名は。」聖地の記事 https://newt.net/jpn/mag-750374543634",
+    "en": "NEWT (Reiwa Travel) article on Your Name. locations https://newt.net/jpn/mag-750374543634"
+   },
+   {
+    "ja": "聖地巡礼ギルド（株式会社LiberT）「君の名は。」 https://libert.co.jp/pilgrimage-guild/kiminona/",
+    "en": "Pilgrimage Guild (LiberT) Your Name. https://libert.co.jp/pilgrimage-guild/kiminona/"
+   },
+   {
+    "ja": "聖地巡礼マップ jpcmap（渋谷） https://jpcmap.com/entame/shinkai/kimino_nawa_shibuya",
+    "en": "jpcmap (Shibuya) https://jpcmap.com/entame/shinkai/kimino_nawa_shibuya"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その1「渋谷」（2018） https://welcometokyo.hatenablog.com/entry/2018/04/25/233000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.1 Shibuya (2018) https://welcometokyo.hatenablog.com/entry/2018/04/25/233000"
+   }
+  ]
+ },
+ {
+  "id": "kinokunizaka",
+  "name": {
+   "ja": "紀之国坂（首都高4号の高架沿い）",
+   "en": "Kinokunizaka slope (along the Shuto Expressway No.4)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都港区元赤坂二丁目",
+   "en": "Moto-Akasaka 2-chome, Minato, Tokyo"
+  },
+  "stand": {
+   "ja": "首都高の高架の下、外堀沿いの歩道（仮）",
+   "en": "The sidewalk under the expressway along the moat (sample)"
+  },
+  "lat": 35.6791,
+  "lng": 139.7329,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "車の多い道路の脇です。車道に出ないでください",
+    "迎賓館は塀の外から見るだけにしてください"
+   ],
+   "en": [
+    "Beside a busy road. Do not step into the roadway",
+    "View the State Guest House only from outside the wall"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "ブログ アストラルのつれづれ旅日記（2016-10-26） https://astral-tanbou.com/entry/2016/10/26/210639",
+    "en": "Blog Astral travel diary (2016-10-26) https://astral-tanbou.com/entry/2016/10/26/210639"
+   },
+   {
+    "ja": "ブログ 想景の地（赤坂周辺の首都高4号線沿い） https://fujisyuu01.hatenablog.jp/entry/15000525",
+    "en": "Blog Sokei no Chi (along the Shuto Expressway No.4 near Akasaka) https://fujisyuu01.hatenablog.jp/entry/15000525"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その8「紀之国坂」（2018） https://welcometokyo.hatenablog.com/entry/2018/05/11/180000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.8 Kinokunizaka (2018) https://welcometokyo.hatenablog.com/entry/2018/05/11/180000"
+   }
+  ]
+ },
+ {
+  "id": "benkeibashi",
+  "name": {
+   "ja": "弁慶橋（赤坂見附）",
+   "en": "Benkei Bridge (Akasaka-mitsuke)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都千代田区紀尾井町・港区元赤坂",
+   "en": "Kioicho, Chiyoda / Moto-Akasaka, Minato, Tokyo"
+  },
+  "stand": {
+   "ja": "橋の歩道から、弁慶濠と首都高を背に（仮）",
+   "en": "On the bridge sidewalk, with the Benkei moat and expressway behind (sample)"
+  },
+  "lat": 35.67886,
+  "lng": 139.73625,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "歩道が狭い橋です。立ち止まって道をふさがないでください",
+    "欄干に乗ったり身を乗り出したりしないでください"
+   ],
+   "en": [
+    "The bridge sidewalk is narrow. Do not block it",
+    "Do not climb or lean over the railings"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "聖地巡礼.com「君の名は。」 https://anime-pilgrimage.com/your-name/",
+    "en": "anime-pilgrimage.com Your Name. https://anime-pilgrimage.com/your-name/"
+   },
+   {
+    "ja": "ブログ アストラルのつれづれ旅日記（2016-10-26） https://astral-tanbou.com/entry/2016/10/26/210639",
+    "en": "Blog Astral travel diary (2016-10-26) https://astral-tanbou.com/entry/2016/10/26/210639"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その9「赤坂見附」（2018） https://welcometokyo.hatenablog.com/entry/2018/05/12/170000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.9 Akasaka-mitsuke (2018) https://welcometokyo.hatenablog.com/entry/2018/05/12/170000"
+   }
+  ]
+ },
+ {
+  "id": "kitasando",
+  "name": {
+   "ja": "北参道駅（東京メトロ副都心線）",
+   "en": "Kita-sando Station (Tokyo Metro Fukutoshin Line)"
+  },
+  "area": {
+   "ja": "東京",
+   "en": "Tokyo"
+  },
+  "address": {
+   "ja": "東京都渋谷区千駄ヶ谷四丁目",
+   "en": "Sendagaya 4-chome, Shibuya, Tokyo"
+  },
+  "stand": {
+   "ja": "駅の出口のまわり（仮。駅名は劇中に出ず、背景から当てられたもの）",
+   "en": "Around the station exits (sample; the station is not named in the film, it was identified from the background)"
+  },
+  "lat": 35.6785,
+  "lng": 139.70541,
+  "cert": "fan",
+  "cautions": {
+   "ja": [
+    "出口で人の流れをふさがないでください",
+    "駅員さんや通る人を撮らないでください"
+   ],
+   "en": [
+    "Do not block people at the exits",
+    "Do not photograph staff or passers-by"
+   ]
+  },
+  "sources": [
+   {
+    "ja": "NEWT（令和トラベル）の「君の名は。」聖地の記事 https://newt.net/jpn/mag-750374543634",
+    "en": "NEWT (Reiwa Travel) article on Your Name. locations https://newt.net/jpn/mag-750374543634"
+   },
+   {
+    "ja": "聖地巡礼ギルド（株式会社LiberT）「君の名は。」 https://libert.co.jp/pilgrimage-guild/kiminona/",
+    "en": "Pilgrimage Guild (LiberT) Your Name. https://libert.co.jp/pilgrimage-guild/kiminona/"
+   },
+   {
+    "ja": "ブログ 想景の地（北参道） https://fujisyuu01.hatenablog.jp/entry/2019/08/25/090648",
+    "en": "Blog Sokei no Chi (Kita-sando) https://fujisyuu01.hatenablog.jp/entry/2019/08/25/090648"
+   },
+   {
+    "ja": "ブログ Welcome Tokyo!「君の名は。」の聖地巡礼東京編のまとめ その3「原宿・北参道・表参道」（2018） https://welcometokyo.hatenablog.com/entry/2018/05/01/160000",
+    "en": "Blog Welcome Tokyo!, Tokyo locations summary No.3 Harajuku, Kita-sando, Omotesando (2018) https://welcometokyo.hatenablog.com/entry/2018/05/01/160000"
+   }
+  ]
  }
 ];
 const SCENES = [
@@ -525,8 +913,25 @@ const SCENES = [
   "quote": "quotes/s02.jpg"
  },
  {
-  "id": "s03",
+  "id": "s12",
   "no": 3,
+  "chapter": "tokyo",
+  "place": "roppongi",
+  "title": {
+   "ja": "デートの終わり、展望台で",
+   "en": "The date ends at the observation deck"
+  },
+  "photo": null,
+  "keywords": "六本木 展望台 デート 奥寺 先輩 東京タワー 夜景",
+  "desc": {
+   "ja": "瀧（中身は三葉）と奥寺先輩のデート。美術館のあと展望台に寄りますが、話はかみ合わず、気まずいまま別れます。窓の外に東京タワーが見える高い展望台です。",
+   "en": "Taki (with Mitsuha inside) on a date with Okudera. After the museum they stop at an observation deck, but the conversation falls flat and they part awkwardly. A high deck with Tokyo Tower outside the window."
+  },
+  "video": null
+ },
+ {
+  "id": "s03",
+  "no": 4,
   "chapter": "tokyo",
   "place": "nishishinjuku",
   "title": {
@@ -551,7 +956,7 @@ const SCENES = [
  },
  {
   "id": "s04",
-  "no": 4,
+  "no": 5,
   "chapter": "tokyo",
   "place": "shinanomachi",
   "title": {
@@ -575,8 +980,25 @@ const SCENES = [
   "quote": "quotes/s04.jpg"
  },
  {
+  "id": "s13",
+  "no": 6,
+  "chapter": "search",
+  "place": "tokyost",
+  "title": {
+   "ja": "東京駅から、飛騨へ",
+   "en": "From Tokyo Station to Hida"
+  },
+  "photo": null,
+  "keywords": "東京駅 新幹線 飛騨 出発 司 奥寺",
+  "desc": {
+   "ja": "入れ替わりが途絶えたあと、瀧は記憶の中の景色だけを頼りに飛騨へ向かいます。東京駅の新幹線のりばでは、心配した奥寺先輩と司が待っていて、3人で旅に出ます。",
+   "en": "After the swaps stop, Taki sets out for Hida with only the scenery in his memory. At the Shinkansen gates of Tokyo Station, Okudera and Tsukasa are waiting, and the three set off together."
+  },
+  "video": null
+ },
+ {
   "id": "s05",
-  "no": 5,
+  "no": 7,
   "chapter": "search",
   "place": "hidafurukawa",
   "title": {
@@ -600,7 +1022,7 @@ const SCENES = [
  },
  {
   "id": "s06",
-  "no": 6,
+  "no": 8,
   "chapter": "search",
   "place": "hidalib",
   "title": {
@@ -625,7 +1047,7 @@ const SCENES = [
  },
  {
   "id": "s07",
-  "no": 7,
+  "no": 9,
   "chapter": "search",
   "place": "kehi",
   "title": {
@@ -650,7 +1072,7 @@ const SCENES = [
  },
  {
   "id": "s08",
-  "no": 8,
+  "no": 10,
   "chapter": "search",
   "place": "suwa",
   "title": {
@@ -675,7 +1097,7 @@ const SCENES = [
  },
  {
   "id": "s10",
-  "no": 9,
+  "no": 11,
   "chapter": "reunion",
   "place": "maedaminami",
   "title": {
@@ -699,8 +1121,42 @@ const SCENES = [
   "quote": "quotes/s10.jpg"
  },
  {
+  "id": "s14",
+  "no": 12,
+  "chapter": "reunion",
+  "place": "omotesando",
+  "title": {
+   "ja": "東京の街で、瀧を探す",
+   "en": "Searching Tokyo for Taki"
+  },
+  "photo": null,
+  "keywords": "表参道 原宿 三葉 東京 探す",
+  "desc": {
+   "ja": "瀧に会いたくて東京に出てきた三葉が、どこにいるかも分からないまま街を歩きます。並木の大通りが、そのころの東京として描かれます。",
+   "en": "Wanting to see Taki, Mitsuha comes to Tokyo and walks the streets without knowing where he is. A tree-lined avenue stands for the Tokyo of that time."
+  },
+  "video": null
+ },
+ {
+  "id": "s15",
+  "no": 13,
+  "chapter": "reunion",
+  "place": "yoyogi",
+  "title": {
+   "ja": "ホームのベンチで、見つける",
+   "en": "Spotting him from a platform bench"
+  },
+  "photo": null,
+  "keywords": "代々木 駅 ホーム ベンチ 総武線 三葉 電車",
+  "desc": {
+   "ja": "探し疲れてホームのベンチに座る三葉。止まった電車の窓の中に瀧を見つけ、思わず乗り込みます。黄色い帯の総武線のホームです。",
+   "en": "Tired from searching, Mitsuha sits on a platform bench. She spots Taki through the window of a stopped train and jumps aboard. The platform of the yellow-striped Sobu Line."
+  },
+  "video": null
+ },
+ {
   "id": "s11",
-  "no": 10,
+  "no": 14,
   "chapter": "reunion",
   "place": "yotsuya",
   "title": {
@@ -724,8 +1180,76 @@ const SCENES = [
   "quote": "quotes/s11.jpg"
  },
  {
+  "id": "s16",
+  "no": 15,
+  "chapter": "reunion",
+  "place": "shibuya",
+  "title": {
+   "ja": "交差点を見下ろすカフェで",
+   "en": "A café above the crossing"
+  },
+  "photo": null,
+  "keywords": "渋谷 スタバ カフェ 就職活動 交差点 5年後",
+  "desc": {
+   "ja": "5年後、就職活動中の瀧がカフェで手帳を開き、面接の予定を確かめます。近くの席には、結婚の話をする二人。スクランブル交差点を見下ろす店です。",
+   "en": "Five years later, job-hunting Taki checks his interview schedule in a café. At a nearby table, a couple talk about their wedding. The café overlooks the scramble crossing."
+  },
+  "video": null
+ },
+ {
+  "id": "s17",
+  "no": 16,
+  "chapter": "reunion",
+  "place": "kinokunizaka",
+  "title": {
+   "ja": "高架の下を、先輩と歩く",
+   "en": "Walking under the expressway with Okudera"
+  },
+  "photo": null,
+  "keywords": "紀之国坂 赤坂 首都高 奥寺 先輩 5年後 夕方",
+  "desc": {
+   "ja": "5年後、社会人になった奥寺先輩と、就職活動中の瀧が夕方に並んで歩きます。頭の上を首都高が走る、外堀沿いの坂道です。",
+   "en": "Five years later, Okudera, now working, and job-hunting Taki walk side by side in the evening. A slope along the moat with the expressway overhead."
+  },
+  "video": null
+ },
+ {
+  "id": "s18",
+  "no": 17,
+  "chapter": "reunion",
+  "place": "benkeibashi",
+  "title": {
+   "ja": "橋の上で、先輩と別れる",
+   "en": "Parting with Okudera on the bridge"
+  },
+  "photo": null,
+  "keywords": "弁慶橋 赤坂見附 奥寺 先輩 5年後 堀",
+  "desc": {
+   "ja": "坂道に続いて、二人は堀にかかる橋を渡りながら話します。先輩の手には指輪。瀧は何かを探し続けていると言われます。",
+   "en": "Continuing on, the two talk as they cross a bridge over the moat. Okudera wears a ring and tells Taki he still seems to be searching for something."
+  },
+  "video": null
+ },
+ {
+  "id": "s19",
+  "no": 18,
+  "chapter": "reunion",
+  "place": "kitasando",
+  "title": {
+   "ja": "大人の三葉が使う駅",
+   "en": "The station adult Mitsuha uses"
+  },
+  "photo": null,
+  "keywords": "北参道 駅 三葉 5年後 電車 副都心線",
+  "desc": {
+   "ja": "5年後、東京で暮らす大人の三葉が使う駅。ここから乗った電車で、並んで走る電車の中の瀧と目が合います。駅の名前は劇中に出ず、背景からファンが当てた場所です。",
+   "en": "Five years later, the station adult Mitsuha uses in Tokyo. On the train she takes from here, her eyes meet Taki's in a train running alongside. The station is not named in the film; fans identified it from the background."
+  },
+  "video": null
+ },
+ {
   "id": "s09",
-  "no": 11,
+  "no": 19,
   "chapter": "reunion",
   "place": "suga",
   "title": {
